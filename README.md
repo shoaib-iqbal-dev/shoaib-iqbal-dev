@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi there, I'm Shoaib Iqbal 👋
 
-<!--
-**shoaib-iqbal-dev/shoaib-iqbal-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### BS Software Engineering | IT Specialist | Technical Instructor
+I am a Software Engineering graduate with a strong focus on building practical management systems. My background combines 9 years of experience in IT operations and teaching computer science to over 1,000 students.
 
-Here are some ideas to get you started:
+- 🛠 **Languages:** C++, HTML5, CSS3, PHP, SQL
+- 🤖 **Tech Workflow:** AI-Assisted Development (ChatGPT/Gemini) + Manual Debugging
+- 🌱 I’m currently improving my skills in full-stack web development.
+- 📫 How to reach me: engrsim516@gmail.com
+- 🔗 LinkedIn: [shoaib-iqbal-dev](https://www.linkedin.com/in/shoaib-iqbal-dev)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+### 🚀 Featured Projects
+*All projects below were developed using AI for rapid prototyping followed by my manual logic rebuilding and debugging.*
